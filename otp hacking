@@ -1,0 +1,19 @@
+Step-by-Step Installation in Termux
+# 1. Update & upgrade Termux
+pkg update && pkg upgrade -y
+
+# 2. Install dependencies
+pkg install git python -y
+
+# 3. Clone this repository
+git clone https://github.com/<YOUR_GITHUB_USERNAME>/HCO-OTP-Snag.git
+
+# 4. Enter the project folder
+cd HCO-OTP-Snag
+
+# 5. Install Python requirements
+pip install -r requirements.txt
+
+# 6. Run the tool
+python otp_snag.py
+ 
