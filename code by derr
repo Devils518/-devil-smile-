@@ -1,0 +1,21 @@
+Manual switch
+Already on the official package? Remove the old npm one, then put the command back:
+
+npm uninstall -g @mmmbuto/codex-cli-termux
+(pkg install --reinstall codex)
+hash -r
+codex --version
+The reinstall is not optional: npm can remove the codex command together with the package. The old codex-exec command belongs to the npm package and disappears with it.
+
+Not migrated yet? Install the official package first:
+
+(pkg install codex)
+If pkg install codex reports the package as already installed but codex still runs the old launcher, use pkg install --reinstall codex.
+
+From then on, update with pkg upgrade codex.
+
+Want the extras?
+The official package is plain Codex. For /loop, /goal, /vivling, /vl and /remote-control, install codex-vl:
+
+npm install -g @mmmbuto/codex-vl
+It runs as codex-vl
